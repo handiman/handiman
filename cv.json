@@ -47,6 +47,7 @@
       "@type": "Role",
       "roleName": "Senior Software Developer",
       "startDate": "2026-11-30",
+      "endDate": "present",
       "description": null,
       "worksFor": {
         "@type": "Organization",
