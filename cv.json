@@ -45,6 +45,58 @@
     },
     {
       "@type": "Role",
+      "roleName": "Senior Software Developer",
+      "startDate": "2026-11-30",
+      "description": null,
+      "worksFor": {
+        "@type": "Organization",
+        "name": "KGK"
+      },
+      "keywords": [
+        {
+          "@type": "DefinedTerm",
+          "name": "C#"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": ".NET"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "ASP.NET"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": ".NET Aspire"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Azure Functions"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Azure Service Bus"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Clean Architecture"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Event Driven Architecture"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Domain Driven Design"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "AI Assisted Development (GitHub Copilot)"
+        }
+      ]
+    },
+    {
+      "@type": "Role",
       "roleName": "Senior Software Engineer",
       "startDate": "2021-10-11",
       "endDate": "2025-12-05",
